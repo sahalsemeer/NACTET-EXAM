@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome</title>
+</head>
+<body>
+    <script>
+
+        let word = prompt('enter the words:')
+        function isPalindrome(str){
+            let value = str.toLowerCase()
+            let reverse = value.split('').reverse().join('')
+            return value === reverse
+        }
+
+        if(isPalindrome(word)){
+            alert("is a palindrome!")
+        }
+        else{
+            alert("is not a palindorme!")
+        }
+    </script>
+</body>
+</html>
